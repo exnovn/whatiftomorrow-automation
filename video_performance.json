@@ -1914,8 +1914,8 @@
       "category": "history_althistory",
       "title": "What If the Minoans Never Fell?",
       "uploaded_at": "2026-11-25T04:47:56.320142",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 13
     },
     {
       "video_id": "0n7AiXHiuoc",
@@ -1995,6 +1995,15 @@
       "category": "space_science",
       "title": "What If a Rogue Planet Blocked the Sun?",
       "uploaded_at": "2026-11-28T03:44:08.076458",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "3U9CUeer3Ac",
+      "topic": "Aztec gunpowder",
+      "category": "history_althistory",
+      "title": "What If the Aztecs Mastered Gunpowder?",
+      "uploaded_at": "2026-11-28T19:22:45.668912",
       "views_checked": false,
       "views": 0
     }
