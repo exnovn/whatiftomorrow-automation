@@ -1923,8 +1923,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Volcanic Eruption Darkened Half the World Overnight?",
       "uploaded_at": "2026-11-25T20:53:29.439032",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 1
     },
     {
       "video_id": "y-y8O7S8xEI",
@@ -2004,6 +2004,15 @@
       "category": "history_althistory",
       "title": "What If the Aztecs Mastered Gunpowder?",
       "uploaded_at": "2026-11-28T19:22:45.668912",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "5I4ybsT2dZQ",
+      "topic": "Greek steam age",
+      "category": "history_althistory",
+      "title": "What If Ancient Greece Invented Steam Power?",
+      "uploaded_at": "2026-11-28T22:40:26.421665",
       "views_checked": false,
       "views": 0
     }
