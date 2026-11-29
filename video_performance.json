@@ -1932,8 +1932,8 @@
       "category": "space_science",
       "title": "What If the Sun Unleashed a Super‑Flare?",
       "uploaded_at": "2026-11-26T00:50:04.973193",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 4
     },
     {
       "video_id": "Wrv4RB_oGwE",
@@ -2013,6 +2013,15 @@
       "category": "history_althistory",
       "title": "What If Ancient Greece Invented Steam Power?",
       "uploaded_at": "2026-11-28T22:40:26.421665",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "StwvMl7yivI",
+      "topic": "Great Plains supervolcano",
+      "category": "disaster_mystery_survival",
+      "title": "What If a Supervolcano Erupts Under the Great Plains?",
+      "uploaded_at": "2026-11-29T02:50:39.006465",
       "views_checked": false,
       "views": 0
     }
