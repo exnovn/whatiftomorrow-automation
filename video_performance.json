@@ -1941,7 +1941,7 @@
       "category": "space_science",
       "title": "What If the Sun Turned Into a Neutron Star?",
       "uploaded_at": "2026-11-26T03:58:23.266788",
-      "views_checked": false,
+      "views_checked": true,
       "views": 0
     },
     {
@@ -2022,6 +2022,15 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Supervolcano Erupts Under the Great Plains?",
       "uploaded_at": "2026-11-29T02:50:39.006465",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "JMBRxOPQBGM",
+      "topic": "Assyrian Empire",
+      "category": "history_althistory",
+      "title": "What If the Assyrian Empire Never Fell?",
+      "uploaded_at": "2026-11-29T19:45:35.987698",
       "views_checked": false,
       "views": 0
     }
