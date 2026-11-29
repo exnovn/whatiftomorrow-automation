@@ -1950,8 +1950,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Super‑Tornado Ravaged the Heartland?",
       "uploaded_at": "2026-11-26T20:44:42.429137",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 67
     },
     {
       "video_id": "v8S61A32l3k",
@@ -2031,6 +2031,15 @@
       "category": "history_althistory",
       "title": "What If the Assyrian Empire Never Fell?",
       "uploaded_at": "2026-11-29T19:45:35.987698",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "pgTRXyGtIII",
+      "topic": "Maya empire",
+      "category": "history_althistory",
+      "title": "What If the Maya Empire Stopped Columbus?",
+      "uploaded_at": "2026-11-29T22:58:54.010463",
       "views_checked": false,
       "views": 0
     }
