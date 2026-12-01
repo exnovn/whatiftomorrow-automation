@@ -1995,8 +1995,8 @@
       "category": "space_science",
       "title": "What If a Rogue Planet Blocked the Sun?",
       "uploaded_at": "2026-11-28T03:44:08.076458",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 21
     },
     {
       "video_id": "3U9CUeer3Ac",
@@ -2058,6 +2058,15 @@
       "category": "space_science",
       "title": "What If a Black Hole Jet Hit Earth?",
       "uploaded_at": "2026-12-01T00:43:24.828527",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "Tg2uafbNacQ",
+      "topic": "Indian gunpowder",
+      "category": "history_althistory",
+      "title": "What If Ancient India Invented Gunpowder?",
+      "uploaded_at": "2026-12-01T07:28:47.416139",
       "views_checked": false,
       "views": 0
     }
