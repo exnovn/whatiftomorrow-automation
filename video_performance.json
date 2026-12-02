@@ -2004,8 +2004,8 @@
       "category": "history_althistory",
       "title": "What If the Aztecs Mastered Gunpowder?",
       "uploaded_at": "2026-11-28T19:22:45.668912",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 1
     },
     {
       "video_id": "5I4ybsT2dZQ",
@@ -2013,8 +2013,8 @@
       "category": "history_althistory",
       "title": "What If Ancient Greece Invented Steam Power?",
       "uploaded_at": "2026-11-28T22:40:26.421665",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 21
     },
     {
       "video_id": "StwvMl7yivI",
@@ -2022,7 +2022,7 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Supervolcano Erupts Under the Great Plains?",
       "uploaded_at": "2026-11-29T02:50:39.006465",
-      "views_checked": false,
+      "views_checked": true,
       "views": 0
     },
     {
@@ -2076,6 +2076,15 @@
       "category": "history_althistory",
       "title": "What If the Bronze Age Never Fell",
       "uploaded_at": "2026-12-01T10:37:39.771245",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "7E9ycRrpF2A",
+      "topic": "Aztec conquest",
+      "category": "history_althistory",
+      "title": "What If the Aztecs Captured Cortés?",
+      "uploaded_at": "2026-12-02T10:13:35.183314",
       "views_checked": false,
       "views": 0
     }
