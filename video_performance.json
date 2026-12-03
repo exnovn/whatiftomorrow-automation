@@ -2031,8 +2031,8 @@
       "category": "history_althistory",
       "title": "What If the Assyrian Empire Never Fell?",
       "uploaded_at": "2026-11-29T19:45:35.987698",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 102
     },
     {
       "video_id": "pgTRXyGtIII",
@@ -2040,8 +2040,8 @@
       "category": "history_althistory",
       "title": "What If the Maya Empire Stopped Columbus?",
       "uploaded_at": "2026-11-29T22:58:54.010463",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 49
     },
     {
       "video_id": "t50WNWIk9pY",
@@ -2049,8 +2049,8 @@
       "category": "space_science",
       "title": "What If the Sun Lost 10% of Its Mass?",
       "uploaded_at": "2026-11-30T03:09:45.234673",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 1
     },
     {
       "video_id": "XrgL8VZ53hI",
@@ -2103,6 +2103,15 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Methane Bubble Exploded Under the Pacific?",
       "uploaded_at": "2026-12-02T17:16:13.363230",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "X9cuMUJpxsY",
+      "topic": "Sahara crystal eruption",
+      "category": "disaster_mystery_survival",
+      "title": "What If a Crystal Cavern Blew Up the Sahara?",
+      "uploaded_at": "2026-12-03T14:12:51.064390",
       "views_checked": false,
       "views": 0
     }
