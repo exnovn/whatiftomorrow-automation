@@ -2058,8 +2058,8 @@
       "category": "space_science",
       "title": "What If a Black Hole Jet Hit Earth?",
       "uploaded_at": "2026-12-01T00:43:24.828527",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 114
     },
     {
       "video_id": "Tg2uafbNacQ",
@@ -2067,8 +2067,8 @@
       "category": "history_althistory",
       "title": "What If Ancient India Invented Gunpowder?",
       "uploaded_at": "2026-12-01T07:28:47.416139",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 66
     },
     {
       "video_id": "lD7O1r2Ag50",
@@ -2076,8 +2076,8 @@
       "category": "history_althistory",
       "title": "What If the Bronze Age Never Fell",
       "uploaded_at": "2026-12-01T10:37:39.771245",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 37
     },
     {
       "video_id": "7E9ycRrpF2A",
@@ -2130,6 +2130,15 @@
       "category": "space_science",
       "title": "What If the Sun Became a Pulsar?",
       "uploaded_at": "2026-12-03T21:21:29.557871",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "6EwXEiU43do",
+      "topic": "Alexandria Library",
+      "category": "history_althistory",
+      "title": "What If the Library of Alexandria Never Burned?",
+      "uploaded_at": "2026-12-04T10:57:07.181528",
       "views_checked": false,
       "views": 0
     }
