@@ -2085,8 +2085,8 @@
       "category": "history_althistory",
       "title": "What If the Aztecs Captured Cortés?",
       "uploaded_at": "2026-12-02T10:13:35.183314",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 1
     },
     {
       "video_id": "_XoycLe969E",
@@ -2094,8 +2094,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If an Ice Meteor Frozen the Sahara?",
       "uploaded_at": "2026-12-02T14:17:37.620649",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 31
     },
     {
       "video_id": "zCTb_XJFhh4",
@@ -2103,8 +2103,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Methane Bubble Exploded Under the Pacific?",
       "uploaded_at": "2026-12-02T17:16:13.363230",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 38
     },
     {
       "video_id": "X9cuMUJpxsY",
@@ -2166,6 +2166,15 @@
       "category": "space_science",
       "title": "What If Earth Jumped Inside Mercury's Orbit?",
       "uploaded_at": "2026-12-05T03:22:36.714019",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "66XCevBSPgo",
+      "topic": "Mongol Europe",
+      "category": "history_althistory",
+      "title": "What If the Mongols Conquered All of Europe?",
+      "uploaded_at": "2026-12-05T19:43:09.676877",
       "views_checked": false,
       "views": 0
     }
