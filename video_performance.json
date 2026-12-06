@@ -2130,8 +2130,8 @@
       "category": "space_science",
       "title": "What If the Sun Became a Pulsar?",
       "uploaded_at": "2026-12-03T21:21:29.557871",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 5
     },
     {
       "video_id": "6EwXEiU43do",
@@ -2202,6 +2202,15 @@
       "category": "history_althistory",
       "title": "What If Ancient Greece Mastered Electricity?",
       "uploaded_at": "2026-12-06T19:43:25.437708",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "poK54M8RNaQ",
+      "topic": "hidden ocean",
+      "category": "disaster_mystery_survival",
+      "title": "What If Earth's Crust Unleashed a Hidden Ocean?",
+      "uploaded_at": "2026-12-06T23:02:58.169361",
       "views_checked": false,
       "views": 0
     }
