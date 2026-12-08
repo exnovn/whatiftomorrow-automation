@@ -2139,8 +2139,8 @@
       "category": "history_althistory",
       "title": "What If the Library of Alexandria Never Burned?",
       "uploaded_at": "2026-12-04T10:57:07.181528",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 19
     },
     {
       "video_id": "jxkh1TaKQog",
@@ -2148,8 +2148,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If Earth's Core Stopped Rotating",
       "uploaded_at": "2026-12-04T20:08:42.360835",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 1
     },
     {
       "video_id": "3h0sZ1HFTyY",
@@ -2157,8 +2157,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Giant Sinkhole Swallowed Manhattan?",
       "uploaded_at": "2026-12-04T23:38:39.192244",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 1
     },
     {
       "video_id": "YVQ6zEWMjMs",
@@ -2220,6 +2220,15 @@
       "category": "space_science",
       "title": "What If the Moon Vanished Tonight?",
       "uploaded_at": "2026-12-07T03:00:56.907250",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "AAze51c2teA",
+      "topic": "solar gravity reversal",
+      "category": "space_science",
+      "title": "What If the Sun Started Repelling Everything?",
+      "uploaded_at": "2026-12-08T01:00:25.365454",
       "views_checked": false,
       "views": 0
     }
