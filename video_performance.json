@@ -2166,8 +2166,8 @@
       "category": "space_science",
       "title": "What If Earth Jumped Inside Mercury's Orbit?",
       "uploaded_at": "2026-12-05T03:22:36.714019",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 2
     },
     {
       "video_id": "66XCevBSPgo",
@@ -2229,6 +2229,15 @@
       "category": "space_science",
       "title": "What If the Sun Started Repelling Everything?",
       "uploaded_at": "2026-12-08T01:00:25.365454",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "GgpF0lr5HNE",
+      "topic": "Bermuda Triangle portal",
+      "category": "disaster_mystery_survival",
+      "title": "What If the Bermuda Triangle Was a Portal?",
+      "uploaded_at": "2026-12-08T05:31:23.202556",
       "views_checked": false,
       "views": 0
     }
