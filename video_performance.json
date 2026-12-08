@@ -2175,8 +2175,8 @@
       "category": "history_althistory",
       "title": "What If the Mongols Conquered All of Europe?",
       "uploaded_at": "2026-12-05T19:43:09.676877",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 157
     },
     {
       "video_id": "BEAnAnRvYrE",
@@ -2247,6 +2247,15 @@
       "category": "history_althistory",
       "title": "What If Constantinople Never Fell?",
       "uploaded_at": "2026-12-08T07:26:28.986075",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "y5NrrImPnv8",
+      "topic": "Ottoman steam age",
+      "category": "history_althistory",
+      "title": "What If the Ottomans Invented Steam in 1520?",
+      "uploaded_at": "2026-12-08T22:52:07.773468",
       "views_checked": false,
       "views": 0
     }
