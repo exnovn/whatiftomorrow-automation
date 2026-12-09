@@ -2193,8 +2193,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Meteor Cracked Antarctica and Triggered a Global Megatsunami?",
       "uploaded_at": "2026-12-06T02:59:23.905701",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 4
     },
     {
       "video_id": "G9m8EGj_5eY",
@@ -2265,6 +2265,15 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Hidden Ocean Opened Beneath LA?",
       "uploaded_at": "2026-12-09T02:16:23.100399",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "o4ejDQTQR34",
+      "topic": "nearby supernova",
+      "category": "space_science",
+      "title": "What If a Supernova Exploded Next Door?",
+      "uploaded_at": "2026-12-09T06:28:22.629629",
       "views_checked": false,
       "views": 0
     }
