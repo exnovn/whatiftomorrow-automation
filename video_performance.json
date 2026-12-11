@@ -2229,8 +2229,8 @@
       "category": "space_science",
       "title": "What If the Sun Started Repelling Everything?",
       "uploaded_at": "2026-12-08T01:00:25.365454",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 287
     },
     {
       "video_id": "GgpF0lr5HNE",
@@ -2301,6 +2301,15 @@
       "category": "history_althistory",
       "title": "What If Carthage Conquered Rome?",
       "uploaded_at": "2026-12-10T10:10:53.839159",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "omaS6FtEUSQ",
+      "topic": "Atlantic comet impact",
+      "category": "disaster_mystery_survival",
+      "title": "What If a Comet Hit the Atlantic?",
+      "uploaded_at": "2026-12-11T05:01:13.189072",
       "views_checked": false,
       "views": 0
     }
