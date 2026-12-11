@@ -2238,8 +2238,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If the Bermuda Triangle Was a Portal?",
       "uploaded_at": "2026-12-08T05:31:23.202556",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 49
     },
     {
       "video_id": "J7isdOvzuN8",
@@ -2247,8 +2247,8 @@
       "category": "history_althistory",
       "title": "What If Constantinople Never Fell?",
       "uploaded_at": "2026-12-08T07:26:28.986075",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 3
     },
     {
       "video_id": "y5NrrImPnv8",
@@ -2310,6 +2310,15 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Comet Hit the Atlantic?",
       "uploaded_at": "2026-12-11T05:01:13.189072",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "bVUWEBQRvoY",
+      "topic": "magnetic pole reversal",
+      "category": "disaster_mystery_survival",
+      "title": "What If Earth’s Magnetic Field Flipped Overnight?",
+      "uploaded_at": "2026-12-11T08:19:33.017481",
       "views_checked": false,
       "views": 0
     }
