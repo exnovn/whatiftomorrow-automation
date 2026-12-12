@@ -2274,8 +2274,8 @@
       "category": "space_science",
       "title": "What If a Supernova Exploded Next Door?",
       "uploaded_at": "2026-12-09T06:28:22.629629",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 409
     },
     {
       "video_id": "oWk8C5wreto",
@@ -2337,6 +2337,15 @@
       "category": "history_althistory",
       "title": "What If Napoleon Won Waterloo",
       "uploaded_at": "2026-12-12T04:52:06.535178",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "HP8fb-5fa3M",
+      "topic": "dinosaur survival",
+      "category": "disaster_mystery_survival",
+      "title": "What If a T‑Rex Roamed Modern New York?",
+      "uploaded_at": "2026-12-12T08:33:27.955839",
       "views_checked": false,
       "views": 0
     }
