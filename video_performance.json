@@ -2256,8 +2256,8 @@
       "category": "history_althistory",
       "title": "What If the Ottomans Invented Steam in 1520?",
       "uploaded_at": "2026-12-08T22:52:07.773468",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 2
     },
     {
       "video_id": "mi4qME36LDg",
@@ -2265,8 +2265,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Hidden Ocean Opened Beneath LA?",
       "uploaded_at": "2026-12-09T02:16:23.100399",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 2
     },
     {
       "video_id": "o4ejDQTQR34",
@@ -2328,6 +2328,15 @@
       "category": "disaster_mystery_survival",
       "title": "What If Lake Erie Became a Volcano?",
       "uploaded_at": "2026-12-11T11:25:07.030368",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "tINo8-2kHi0",
+      "topic": "Napoleon victory",
+      "category": "history_althistory",
+      "title": "What If Napoleon Won Waterloo",
+      "uploaded_at": "2026-12-12T04:52:06.535178",
       "views_checked": false,
       "views": 0
     }
