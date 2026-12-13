@@ -2283,8 +2283,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Giant Asteroid Created a Pacific Megatsunami?",
       "uploaded_at": "2026-12-10T02:00:42.402722",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 1
     },
     {
       "video_id": "yFzaTMzJLG8",
@@ -2355,6 +2355,15 @@
       "category": "disaster_mystery_survival",
       "title": "What If the Arctic Permafrost Ignites?",
       "uploaded_at": "2026-12-12T11:43:58.033672",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "Ub_BOPCZIoM",
+      "topic": "rogue planet",
+      "category": "space_science",
+      "title": "What If a Rogue Planet Invaded Our Solar System?",
+      "uploaded_at": "2026-12-13T03:37:12.309217",
       "views_checked": false,
       "views": 0
     }
