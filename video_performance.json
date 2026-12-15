@@ -2328,7 +2328,7 @@
       "category": "disaster_mystery_survival",
       "title": "What If Lake Erie Became a Volcano?",
       "uploaded_at": "2026-12-11T11:25:07.030368",
-      "views_checked": false,
+      "views_checked": true,
       "views": 0
     },
     {
@@ -2337,8 +2337,8 @@
       "category": "history_althistory",
       "title": "What If Napoleon Won Waterloo",
       "uploaded_at": "2026-12-12T04:52:06.535178",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 7
     },
     {
       "video_id": "HP8fb-5fa3M",
@@ -2346,8 +2346,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If a T‑Rex Roamed Modern New York?",
       "uploaded_at": "2026-12-12T08:33:27.955839",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 46
     },
     {
       "video_id": "PDXz01AAm5k",
@@ -2409,6 +2409,15 @@
       "category": "space_science",
       "title": "What If the Sun Suddenly Went Cold?",
       "uploaded_at": "2026-12-14T09:52:01.384450",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "145EaK5fFrU",
+      "topic": "solar superflare",
+      "category": "space_science",
+      "title": "What If a Superflare Erased Our Modern World Tomorrow?",
+      "uploaded_at": "2026-12-15T09:12:20.847851",
       "views_checked": false,
       "views": 0
     }
