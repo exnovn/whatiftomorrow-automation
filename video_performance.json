@@ -2364,7 +2364,7 @@
       "category": "space_science",
       "title": "What If a Rogue Planet Invaded Our Solar System?",
       "uploaded_at": "2026-12-13T03:37:12.309217",
-      "views_checked": false,
+      "views_checked": true,
       "views": 0
     },
     {
@@ -2436,6 +2436,15 @@
       "category": "space_science",
       "title": "What If Saturn’s Rings Crashed Into Earth?",
       "uploaded_at": "2026-12-15T15:56:32.119383",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "1ZGpBIAGR88",
+      "topic": "Yellowstone eruption",
+      "category": "disaster_mystery_survival",
+      "title": "What If Yellowstone Went Supervolcanic?",
+      "uploaded_at": "2026-12-16T05:26:27.817865",
       "views_checked": false,
       "views": 0
     }
