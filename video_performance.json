@@ -2373,8 +2373,8 @@
       "category": "space_science",
       "title": "What If a Second Sun Appeared Tonight?",
       "uploaded_at": "2026-12-13T06:43:32.665809",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 48
     },
     {
       "video_id": "mK1YlxjH1sA",
@@ -2445,6 +2445,15 @@
       "category": "disaster_mystery_survival",
       "title": "What If Yellowstone Went Supervolcanic?",
       "uploaded_at": "2026-12-16T05:26:27.817865",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "7bkoRj5L-pQ",
+      "topic": "eternal Roman Empire",
+      "category": "history_althistory",
+      "title": "What If the Roman Empire Never Fell?",
+      "uploaded_at": "2026-12-16T07:51:36.578551",
       "views_checked": false,
       "views": 0
     }
