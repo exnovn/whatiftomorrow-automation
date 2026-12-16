@@ -2382,8 +2382,8 @@
       "category": "space_science",
       "title": "What If the Sun Suddenly Doubled Its Brightness?",
       "uploaded_at": "2026-12-13T09:27:08.496479",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 34
     },
     {
       "video_id": "ZtRjm3hHwp8",
@@ -2454,6 +2454,15 @@
       "category": "history_althistory",
       "title": "What If the Roman Empire Never Fell?",
       "uploaded_at": "2026-12-16T07:51:36.578551",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "WbK2ZGEPfTs",
+      "topic": "Jupiter moon crash",
+      "category": "space_science",
+      "title": "What If Jupiter’s Hidden Moon Crashed Into the Gas Giant?",
+      "uploaded_at": "2026-12-16T09:43:52.096974",
       "views_checked": false,
       "views": 0
     }
