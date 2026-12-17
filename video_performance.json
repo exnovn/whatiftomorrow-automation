@@ -2391,8 +2391,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Supervolcano Bursts in the Pacific Northwest?",
       "uploaded_at": "2026-12-14T02:59:14.227024",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 3
     },
     {
       "video_id": "EZBwg2HiNFY",
@@ -2400,8 +2400,8 @@
       "category": "space_science",
       "title": "What If a Comet Became Earth’s Second Moon?",
       "uploaded_at": "2026-12-14T06:54:35.585883",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 1
     },
     {
       "video_id": "72yPpullqQ8",
@@ -2409,8 +2409,8 @@
       "category": "space_science",
       "title": "What If the Sun Suddenly Went Cold?",
       "uploaded_at": "2026-12-14T09:52:01.384450",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 89
     },
     {
       "video_id": "145EaK5fFrU",
@@ -2490,6 +2490,15 @@
       "category": "disaster_mystery_survival",
       "title": "What If the Pacific Ring of Fire Erupted Overnight?",
       "uploaded_at": "2026-12-17T02:03:50.980237",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "Q5g1vX67ABE",
+      "topic": "sun disappearance",
+      "category": "space_science",
+      "title": "What If the Sun Vanished for One Day?",
+      "uploaded_at": "2026-12-17T18:50:57.372724",
       "views_checked": false,
       "views": 0
     }
