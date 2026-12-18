@@ -2418,7 +2418,7 @@
       "category": "space_science",
       "title": "What If a Superflare Erased Our Modern World Tomorrow?",
       "uploaded_at": "2026-12-15T09:12:20.847851",
-      "views_checked": false,
+      "views_checked": true,
       "views": 0
     },
     {
@@ -2427,8 +2427,8 @@
       "category": "history_althistory",
       "title": "What If Ming China Never Ended Its Treasure Voyages?",
       "uploaded_at": "2026-12-15T13:09:15.277617",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 1
     },
     {
       "video_id": "ySvAfGJRG6k",
@@ -2436,8 +2436,8 @@
       "category": "space_science",
       "title": "What If Saturn’s Rings Crashed Into Earth?",
       "uploaded_at": "2026-12-15T15:56:32.119383",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 3
     },
     {
       "video_id": "1ZGpBIAGR88",
@@ -2517,6 +2517,15 @@
       "category": "history_althistory",
       "title": "What If Britain Won the American Revolution?",
       "uploaded_at": "2026-12-18T01:14:36.376722",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "DXgRGJ4io_k",
+      "topic": "Giant Tornado",
+      "category": "disaster_mystery_survival",
+      "title": "What If a Manhattan‑Sized Tornado Devastated the World?",
+      "uploaded_at": "2026-12-18T17:10:14.450075",
       "views_checked": false,
       "views": 0
     }
