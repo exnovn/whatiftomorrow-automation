@@ -2445,7 +2445,7 @@
       "category": "disaster_mystery_survival",
       "title": "What If Yellowstone Went Supervolcanic?",
       "uploaded_at": "2026-12-16T05:26:27.817865",
-      "views_checked": false,
+      "views_checked": true,
       "views": 0
     },
     {
@@ -2454,8 +2454,8 @@
       "category": "history_althistory",
       "title": "What If the Roman Empire Never Fell?",
       "uploaded_at": "2026-12-16T07:51:36.578551",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 33
     },
     {
       "video_id": "WbK2ZGEPfTs",
@@ -2463,8 +2463,8 @@
       "category": "space_science",
       "title": "What If Jupiter’s Hidden Moon Crashed Into the Gas Giant?",
       "uploaded_at": "2026-12-16T09:43:52.096974",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 28
     },
     {
       "video_id": "1ZQt6qo0fNU",
@@ -2544,6 +2544,15 @@
       "category": "history_althistory",
       "title": "What If the Hittites Mastered Iron a Thousand Years Early?",
       "uploaded_at": "2026-12-19T01:02:21.382316",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "xRXTPKHeCeY",
+      "topic": "Aztec conquest",
+      "category": "history_althistory",
+      "title": "What If the Aztecs Defeated the Spanish?",
+      "uploaded_at": "2026-12-19T16:18:30.558231",
       "views_checked": false,
       "views": 0
     }
