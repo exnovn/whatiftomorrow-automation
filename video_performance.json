@@ -2490,7 +2490,7 @@
       "category": "disaster_mystery_survival",
       "title": "What If the Pacific Ring of Fire Erupted Overnight?",
       "uploaded_at": "2026-12-17T02:03:50.980237",
-      "views_checked": false,
+      "views_checked": true,
       "views": 0
     },
     {
@@ -2571,6 +2571,15 @@
       "category": "space_science",
       "title": "What If Earth Suddenly Had a 48‑Hour Day?",
       "uploaded_at": "2026-12-20T00:30:38.114621",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "MVBeMdkN5VY",
+      "topic": "Minoan Survival",
+      "category": "history_althistory",
+      "title": "What If the Minoan Civilization Never Fell?",
+      "uploaded_at": "2026-12-20T16:33:40.996499",
       "views_checked": false,
       "views": 0
     }
