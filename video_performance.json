@@ -2499,8 +2499,8 @@
       "category": "space_science",
       "title": "What If the Sun Vanished for One Day?",
       "uploaded_at": "2026-12-17T18:50:57.372724",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 151
     },
     {
       "video_id": "kAB-6TKbDI0",
@@ -2580,6 +2580,15 @@
       "category": "history_althistory",
       "title": "What If the Minoan Civilization Never Fell?",
       "uploaded_at": "2026-12-20T16:33:40.996499",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "YmulYZ3YFEQ",
+      "topic": "global blackout",
+      "category": "disaster_mystery_survival",
+      "title": "What If the World Lost Power for a Month?",
+      "uploaded_at": "2026-12-20T20:24:39.391047",
       "views_checked": false,
       "views": 0
     }
