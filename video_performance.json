@@ -2508,8 +2508,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If New York City Became a Volcano?",
       "uploaded_at": "2026-12-17T20:54:52.323627",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 52
     },
     {
       "video_id": "ltswvCe0O_U",
@@ -2589,6 +2589,15 @@
       "category": "disaster_mystery_survival",
       "title": "What If the World Lost Power for a Month?",
       "uploaded_at": "2026-12-20T20:24:39.391047",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "kW15hMgIR2w",
+      "topic": "Venus Cloud Cities",
+      "category": "space_science",
+      "title": "What If We Built Cities in Venus' Clouds?",
+      "uploaded_at": "2026-12-21T00:55:59.212746",
       "views_checked": false,
       "views": 0
     }
