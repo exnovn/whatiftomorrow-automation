@@ -2517,8 +2517,8 @@
       "category": "history_althistory",
       "title": "What If Britain Won the American Revolution?",
       "uploaded_at": "2026-12-18T01:14:36.376722",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 5
     },
     {
       "video_id": "DXgRGJ4io_k",
@@ -2526,8 +2526,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Manhattan‑Sized Tornado Devastated the World?",
       "uploaded_at": "2026-12-18T17:10:14.450075",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 48
     },
     {
       "video_id": "lril2JS0tNI",
@@ -2598,6 +2598,15 @@
       "category": "space_science",
       "title": "What If We Built Cities in Venus' Clouds?",
       "uploaded_at": "2026-12-21T00:55:59.212746",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "2YmgN8Mliog",
+      "topic": "mega landslide tsunami",
+      "category": "disaster_mystery_survival",
+      "title": "What If a 500‑Foot Tsunami Devastates San Francisco?",
+      "uploaded_at": "2026-12-21T20:39:47.809990",
       "views_checked": false,
       "views": 0
     }
