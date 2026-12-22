@@ -2544,8 +2544,8 @@
       "category": "history_althistory",
       "title": "What If the Hittites Mastered Iron a Thousand Years Early?",
       "uploaded_at": "2026-12-19T01:02:21.382316",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 20
     },
     {
       "video_id": "xRXTPKHeCeY",
@@ -2616,6 +2616,15 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Giant Iceberg Stops the Gulf Stream?",
       "uploaded_at": "2026-12-21T23:24:22.149526",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "zf73eW1UCCY",
+      "topic": "planetary alignment",
+      "category": "space_science",
+      "title": "What If All the Planets Aligned Overnight?",
+      "uploaded_at": "2026-12-22T03:01:55.015560",
       "views_checked": false,
       "views": 0
     }
