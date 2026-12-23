@@ -2571,7 +2571,7 @@
       "category": "space_science",
       "title": "What If Earth Suddenly Had a 48‑Hour Day?",
       "uploaded_at": "2026-12-20T00:30:38.114621",
-      "views_checked": false,
+      "views_checked": true,
       "views": 0
     },
     {
@@ -2643,6 +2643,15 @@
       "category": "space_science",
       "title": "What If a Supernova Went Off 10 Light-Years Away?",
       "uploaded_at": "2026-12-22T21:48:05.566299",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "WPJlg8U2jiE",
+      "topic": "Ottoman colonization",
+      "category": "history_althistory",
+      "title": "What If the Ottomans Colonized the Americas?",
+      "uploaded_at": "2026-12-23T01:58:40.907505",
       "views_checked": false,
       "views": 0
     }
