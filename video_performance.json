@@ -2589,7 +2589,7 @@
       "category": "disaster_mystery_survival",
       "title": "What If the World Lost Power for a Month?",
       "uploaded_at": "2026-12-20T20:24:39.391047",
-      "views_checked": false,
+      "views_checked": true,
       "views": 0
     },
     {
@@ -2661,6 +2661,15 @@
       "category": "space_science",
       "title": "What If Earth Moved Closer to the Sun?",
       "uploaded_at": "2026-12-23T18:28:33.670413",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "jGFF9iso32I",
+      "topic": "solar wind tsunami",
+      "category": "space_science",
+      "title": "What If the Sun Sent a Particle Tsunami?",
+      "uploaded_at": "2026-12-23T21:47:33.390571",
       "views_checked": false,
       "views": 0
     }
