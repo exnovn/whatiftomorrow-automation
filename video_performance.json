@@ -2580,8 +2580,8 @@
       "category": "history_althistory",
       "title": "What If the Minoan Civilization Never Fell?",
       "uploaded_at": "2026-12-20T16:33:40.996499",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 1
     },
     {
       "video_id": "YmulYZ3YFEQ",
@@ -2652,6 +2652,15 @@
       "category": "history_althistory",
       "title": "What If the Ottomans Colonized the Americas?",
       "uploaded_at": "2026-12-23T01:58:40.907505",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "3RKsKT-n-Sc",
+      "topic": "Earth orbital shift",
+      "category": "space_science",
+      "title": "What If Earth Moved Closer to the Sun?",
+      "uploaded_at": "2026-12-23T18:28:33.670413",
       "views_checked": false,
       "views": 0
     }
