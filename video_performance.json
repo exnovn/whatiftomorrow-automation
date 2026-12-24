@@ -2598,8 +2598,8 @@
       "category": "space_science",
       "title": "What If We Built Cities in Venus' Clouds?",
       "uploaded_at": "2026-12-21T00:55:59.212746",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 2
     },
     {
       "video_id": "2YmgN8Mliog",
@@ -2670,6 +2670,15 @@
       "category": "space_science",
       "title": "What If the Sun Sent a Particle Tsunami?",
       "uploaded_at": "2026-12-23T21:47:33.390571",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "PDBCauJo8Fw",
+      "topic": "West Coast Quake",
+      "category": "disaster_mystery_survival",
+      "title": "What If a 9.5 Earthquake Rips the West Coast Apart",
+      "uploaded_at": "2026-12-24T02:16:45.142097",
       "views_checked": false,
       "views": 0
     }
