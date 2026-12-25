@@ -2625,8 +2625,8 @@
       "category": "space_science",
       "title": "What If All the Planets Aligned Overnight?",
       "uploaded_at": "2026-12-22T03:01:55.015560",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 19
     },
     {
       "video_id": "QyriIuNsQdU",
@@ -2706,6 +2706,15 @@
       "category": "disaster_mystery_survival",
       "title": "What If Sahara Swallows New York?",
       "uploaded_at": "2026-12-25T02:12:16.285180",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "jR-2nhM8kV4",
+      "topic": "axis tilt shift",
+      "category": "space_science",
+      "title": "What If Earth Tilted 90 Degrees Overnight?",
+      "uploaded_at": "2026-12-25T18:07:38.430204",
       "views_checked": false,
       "views": 0
     }
