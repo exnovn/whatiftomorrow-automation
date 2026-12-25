@@ -2634,8 +2634,8 @@
       "category": "space_science",
       "title": "What If the Sun Stopped Spinning?",
       "uploaded_at": "2026-12-22T18:33:47.384957",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 82
     },
     {
       "video_id": "0vnY-qOXRKs",
@@ -2643,8 +2643,8 @@
       "category": "space_science",
       "title": "What If a Supernova Went Off 10 Light-Years Away?",
       "uploaded_at": "2026-12-22T21:48:05.566299",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 74
     },
     {
       "video_id": "WPJlg8U2jiE",
@@ -2715,6 +2715,15 @@
       "category": "space_science",
       "title": "What If Earth Tilted 90 Degrees Overnight?",
       "uploaded_at": "2026-12-25T18:07:38.430204",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "Yvk8VVR99v4",
+      "topic": "planet orbit swap",
+      "category": "space_science",
+      "title": "What If All the Planets Swapped Orbits?",
+      "uploaded_at": "2026-12-25T21:49:07.398443",
       "views_checked": false,
       "views": 0
     }
