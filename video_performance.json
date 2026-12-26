@@ -2652,8 +2652,8 @@
       "category": "history_althistory",
       "title": "What If the Ottomans Colonized the Americas?",
       "uploaded_at": "2026-12-23T01:58:40.907505",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 11
     },
     {
       "video_id": "3RKsKT-n-Sc",
@@ -2724,6 +2724,15 @@
       "category": "space_science",
       "title": "What If All the Planets Swapped Orbits?",
       "uploaded_at": "2026-12-25T21:49:07.398443",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "OiDYvrvFqxs",
+      "topic": "Antarctic Dinosaurs",
+      "category": "disaster_mystery_survival",
+      "title": "What If Living Dinosaurs Emerge From Antarctica?",
+      "uploaded_at": "2026-12-26T02:03:11.365360",
       "views_checked": false,
       "views": 0
     }
