@@ -2679,8 +2679,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If a 9.5 Earthquake Rips the West Coast Apart",
       "uploaded_at": "2026-12-24T02:16:45.142097",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 35
     },
     {
       "video_id": "BKuvaUaqPAM",
@@ -2760,6 +2760,15 @@
       "category": "history_althistory",
       "title": "What If Carthage Had Conquered Rome?",
       "uploaded_at": "2026-12-27T01:12:28.341837",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "aLjUrtUhHNE",
+      "topic": "Arctic Dinosaur Awakening",
+      "category": "disaster_mystery_survival",
+      "title": "What If a T. Rex Walked Out of the Arctic Ice?",
+      "uploaded_at": "2026-12-27T17:40:09.617224",
       "views_checked": false,
       "views": 0
     }
