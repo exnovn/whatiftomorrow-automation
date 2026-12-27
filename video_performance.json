@@ -2670,8 +2670,8 @@
       "category": "space_science",
       "title": "What If the Sun Sent a Particle Tsunami?",
       "uploaded_at": "2026-12-23T21:47:33.390571",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 61
     },
     {
       "video_id": "PDBCauJo8Fw",
@@ -2751,6 +2751,15 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Giant Lava Sea Swallows the Heartland?",
       "uploaded_at": "2026-12-26T20:37:42.539993",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "QyOh8YIsJDE",
+      "topic": "Carthage Wins",
+      "category": "history_althistory",
+      "title": "What If Carthage Had Conquered Rome?",
+      "uploaded_at": "2026-12-27T01:12:28.341837",
       "views_checked": false,
       "views": 0
     }
