@@ -2688,8 +2688,8 @@
       "category": "space_science",
       "title": "What If the Sun Suddenly Went Dark?",
       "uploaded_at": "2026-12-24T18:07:34.232626",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 31
     },
     {
       "video_id": "YYO34uh8DGs",
@@ -2769,6 +2769,15 @@
       "category": "disaster_mystery_survival",
       "title": "What If a T. Rex Walked Out of the Arctic Ice?",
       "uploaded_at": "2026-12-27T17:40:09.617224",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "jEYpnjAfDYk",
+      "topic": "Mars atmosphere shift",
+      "category": "space_science",
+      "title": "What If Mars Became Earth‑Like Overnight?",
+      "uploaded_at": "2026-12-27T21:14:59.044281",
       "views_checked": false,
       "views": 0
     }
