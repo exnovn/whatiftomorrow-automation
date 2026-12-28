@@ -2697,8 +2697,8 @@
       "category": "space_science",
       "title": "What If Earth's Magnetic Shield Vanished Overnight?",
       "uploaded_at": "2026-12-24T21:47:27.140004",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 23
     },
     {
       "video_id": "mWkjOUio8Ls",
@@ -2778,6 +2778,15 @@
       "category": "space_science",
       "title": "What If Mars Became Earth‑Like Overnight?",
       "uploaded_at": "2026-12-27T21:14:59.044281",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "P5SZavFbrx8",
+      "topic": "No Black Death",
+      "category": "history_althistory",
+      "title": "What If the Black Death Never Happened?",
+      "uploaded_at": "2026-12-28T01:58:03.797944",
       "views_checked": false,
       "views": 0
     }
