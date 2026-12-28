@@ -2706,8 +2706,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If Sahara Swallows New York?",
       "uploaded_at": "2026-12-25T02:12:16.285180",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 3
     },
     {
       "video_id": "jR-2nhM8kV4",
@@ -2715,8 +2715,8 @@
       "category": "space_science",
       "title": "What If Earth Tilted 90 Degrees Overnight?",
       "uploaded_at": "2026-12-25T18:07:38.430204",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 30
     },
     {
       "video_id": "Yvk8VVR99v4",
@@ -2724,8 +2724,8 @@
       "category": "space_science",
       "title": "What If All the Planets Swapped Orbits?",
       "uploaded_at": "2026-12-25T21:49:07.398443",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 2
     },
     {
       "video_id": "OiDYvrvFqxs",
@@ -2787,6 +2787,15 @@
       "category": "history_althistory",
       "title": "What If the Black Death Never Happened?",
       "uploaded_at": "2026-12-28T01:58:03.797944",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "mCLyW2mXlUk",
+      "topic": "Neutron Star Oort Cloud",
+      "category": "space_science",
+      "title": "What If a Neutron Star Invaded Our Oort Cloud?",
+      "uploaded_at": "2026-12-28T21:51:24.202808",
       "views_checked": false,
       "views": 0
     }
