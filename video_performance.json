@@ -2751,7 +2751,7 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Giant Lava Sea Swallows the Heartland?",
       "uploaded_at": "2026-12-26T20:37:42.539993",
-      "views_checked": false,
+      "views_checked": true,
       "views": 0
     },
     {
@@ -2823,6 +2823,15 @@
       "category": "history_althistory",
       "title": "What If the Roman Empire Never Fell?",
       "uploaded_at": "2026-12-29T19:27:22.599132",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "7e92ptoKSKk",
+      "topic": "eternal Rome",
+      "category": "history_althistory",
+      "title": "What If the Roman Empire Never Fell?",
+      "uploaded_at": "2026-12-29T22:34:32.224093",
       "views_checked": false,
       "views": 0
     }
