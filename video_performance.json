@@ -2733,8 +2733,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If Living Dinosaurs Emerge From Antarctica?",
       "uploaded_at": "2026-12-26T02:03:11.365360",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 36
     },
     {
       "video_id": "rwcbqqmhRjg",
@@ -2805,6 +2805,15 @@
       "category": "space_science",
       "title": "What If Earth Lost Half Its Gravity?",
       "uploaded_at": "2026-12-29T00:51:32.056202",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "knngdPIO2Dk",
+      "topic": "Han Mediterranean Conquest",
+      "category": "history_althistory",
+      "title": "What If the Han Dynasty Conquered the Mediterranean?",
+      "uploaded_at": "2026-12-29T04:08:46.282041",
       "views_checked": false,
       "views": 0
     }
