@@ -2742,8 +2742,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Hidden Asteroid Belt Hit Earth?",
       "uploaded_at": "2026-12-26T17:11:10.501241",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 24
     },
     {
       "video_id": "YIKeFpHXPQM",
@@ -2814,6 +2814,15 @@
       "category": "history_althistory",
       "title": "What If the Han Dynasty Conquered the Mediterranean?",
       "uploaded_at": "2026-12-29T04:08:46.282041",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "uLG4Yaud9b8",
+      "topic": "Roman Empire Eternal",
+      "category": "history_althistory",
+      "title": "What If the Roman Empire Never Fell?",
+      "uploaded_at": "2026-12-29T19:27:22.599132",
       "views_checked": false,
       "views": 0
     }
