@@ -2778,8 +2778,8 @@
       "category": "space_science",
       "title": "What If Mars Became Earth‑Like Overnight?",
       "uploaded_at": "2026-12-27T21:14:59.044281",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 41
     },
     {
       "video_id": "P5SZavFbrx8",
@@ -2850,6 +2850,15 @@
       "category": "space_science",
       "title": "What If a Solar Superflare Hit Earth Tomorrow?",
       "uploaded_at": "2026-12-30T18:54:32.047708",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "bUgZI72LtUw",
+      "topic": "Byzantine Atlantic Voyage",
+      "category": "history_althistory",
+      "title": "What If Constantinople Launched the First Transatlantic Voyage?",
+      "uploaded_at": "2026-12-30T22:38:34.928098",
       "views_checked": false,
       "views": 0
     }
