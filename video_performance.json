@@ -2769,8 +2769,8 @@
       "category": "disaster_mystery_survival",
       "title": "What If a T. Rex Walked Out of the Arctic Ice?",
       "uploaded_at": "2026-12-27T17:40:09.617224",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 81
     },
     {
       "video_id": "jEYpnjAfDYk",
@@ -2841,6 +2841,15 @@
       "category": "disaster_mystery_survival",
       "title": "What If the Sahara Flooded Overnight?",
       "uploaded_at": "2026-12-30T02:28:20.730780",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "hKbxNwrCOsE",
+      "topic": "solar superflare",
+      "category": "space_science",
+      "title": "What If a Solar Superflare Hit Earth Tomorrow?",
+      "uploaded_at": "2026-12-30T18:54:32.047708",
       "views_checked": false,
       "views": 0
     }
