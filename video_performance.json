@@ -2760,7 +2760,7 @@
       "category": "history_althistory",
       "title": "What If Carthage Had Conquered Rome?",
       "uploaded_at": "2026-12-27T01:12:28.341837",
-      "views_checked": false,
+      "views_checked": true,
       "views": 0
     },
     {
@@ -2832,6 +2832,15 @@
       "category": "history_althistory",
       "title": "What If the Roman Empire Never Fell?",
       "uploaded_at": "2026-12-29T22:34:32.224093",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "QAQiI6VU_zE",
+      "topic": "Sahara Flood",
+      "category": "disaster_mystery_survival",
+      "title": "What If the Sahara Flooded Overnight?",
+      "uploaded_at": "2026-12-30T02:28:20.730780",
       "views_checked": false,
       "views": 0
     }
