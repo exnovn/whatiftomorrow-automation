@@ -2796,8 +2796,8 @@
       "category": "space_science",
       "title": "What If a Neutron Star Invaded Our Oort Cloud?",
       "uploaded_at": "2026-12-28T21:51:24.202808",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 36
     },
     {
       "video_id": "_s7p1NIheWg",
@@ -2877,6 +2877,15 @@
       "category": "history_althistory",
       "title": "What If the Incas Invented Gunpowder?",
       "uploaded_at": "2026-12-31T19:17:17.525716",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "UTDkQzWJ15A",
+      "topic": "Persian Empire",
+      "category": "history_althistory",
+      "title": "What If Persia Ruled the Mediterranean for 500 Years?",
+      "uploaded_at": "2026-12-31T22:28:02.994548",
       "views_checked": false,
       "views": 0
     }
