@@ -2787,8 +2787,8 @@
       "category": "history_althistory",
       "title": "What If the Black Death Never Happened?",
       "uploaded_at": "2026-12-28T01:58:03.797944",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 87
     },
     {
       "video_id": "mCLyW2mXlUk",
@@ -2859,6 +2859,15 @@
       "category": "history_althistory",
       "title": "What If Constantinople Launched the First Transatlantic Voyage?",
       "uploaded_at": "2026-12-30T22:38:34.928098",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "2LFs4UvRF9M",
+      "topic": "Supervolcano eruption",
+      "category": "disaster_mystery_survival",
+      "title": "What If the Colorado Plateau Went Supervolcanic?",
+      "uploaded_at": "2026-12-31T02:10:46.385738",
       "views_checked": false,
       "views": 0
     }
