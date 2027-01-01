@@ -2805,8 +2805,8 @@
       "category": "space_science",
       "title": "What If Earth Lost Half Its Gravity?",
       "uploaded_at": "2026-12-29T00:51:32.056202",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 6
     },
     {
       "video_id": "knngdPIO2Dk",
@@ -2886,6 +2886,15 @@
       "category": "history_althistory",
       "title": "What If Persia Ruled the Mediterranean for 500 Years?",
       "uploaded_at": "2026-12-31T22:28:02.994548",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "LF0e-qIOqf4",
+      "topic": "giant iceberg",
+      "category": "disaster_mystery_survival",
+      "title": "What If a Giant Iceberg Trapped the Gulf?",
+      "uploaded_at": "2027-01-01T02:29:08.437760",
       "views_checked": false,
       "views": 0
     }
