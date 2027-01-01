@@ -2814,8 +2814,8 @@
       "category": "history_althistory",
       "title": "What If the Han Dynasty Conquered the Mediterranean?",
       "uploaded_at": "2026-12-29T04:08:46.282041",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 9
     },
     {
       "video_id": "uLG4Yaud9b8",
@@ -2895,6 +2895,15 @@
       "category": "disaster_mystery_survival",
       "title": "What If a Giant Iceberg Trapped the Gulf?",
       "uploaded_at": "2027-01-01T02:29:08.437760",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "UDvupab89sU",
+      "topic": "Mongol Railway",
+      "category": "history_althistory",
+      "title": "What If the Mongols Built a Railway Across Eurasia?",
+      "uploaded_at": "2027-01-01T19:16:38.449276",
       "views_checked": false,
       "views": 0
     }
