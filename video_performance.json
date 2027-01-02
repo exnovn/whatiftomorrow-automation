@@ -2832,8 +2832,8 @@
       "category": "history_althistory",
       "title": "What If the Roman Empire Never Fell?",
       "uploaded_at": "2026-12-29T22:34:32.224093",
-      "views_checked": false,
-      "views": 0
+      "views_checked": true,
+      "views": 16
     },
     {
       "video_id": "QAQiI6VU_zE",
@@ -2913,6 +2913,15 @@
       "category": "history_althistory",
       "title": "What If Zheng He Found America First?",
       "uploaded_at": "2027-01-01T22:32:04.646710",
+      "views_checked": false,
+      "views": 0
+    },
+    {
+      "video_id": "tQoPtja8yKQ",
+      "topic": "Arctic Methane Burst",
+      "category": "disaster_mystery_survival",
+      "title": "What If a Giant Methane Bubble Erupts Under the Arctic?",
+      "uploaded_at": "2027-01-02T02:26:52.820341",
       "views_checked": false,
       "views": 0
     }
